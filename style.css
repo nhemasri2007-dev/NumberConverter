@@ -1,0 +1,65 @@
+.number
+{
+     width: 50%;       
+    max-width: 300px;  
+    height: 300px;
+    margin: 2rem auto;
+    padding: 20px;
+    box-shadow: 0px 0px 20px rgb(49, 49, 100);
+    border-radius: 10px;
+    text-align: center;
+    background-color:rgb(244, 134, 10);
+}
+h1
+{
+    text-align: center;
+}
+#num
+{
+    font-size: 1.2rem;
+    border-radius: 5px;
+}
+#se
+{
+     font-size: 1.2rem;
+    border-radius: 5px;
+    background-color: rgb(237, 212, 154);
+    color: black;
+}
+#btn
+{
+     font-size: 1.2rem;
+    border-radius: 10px;
+    width: 200px;
+    color:black;
+    background-color: rgb(158, 235, 165);
+    box-shadow: 0px 0px 10px rgb(249, 69, 69) ;
+    cursor: pointer;
+}
+#btn:hover
+{
+      background-color:rgb(160, 252, 142) ;
+    color: white;
+    transition:background 0.3s ease;
+}
+body
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+    background: url(./greenyellow.jpg);
+    background-size: 100%;
+}
+footer
+{
+    text-align: center;
+    margin-top: 200px;
+    background-color: aqua;
+}
+h3
+{
+    text-align: center;
+}
+p
+{
+    color: aliceblue;
+}
